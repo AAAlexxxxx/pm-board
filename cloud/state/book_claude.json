@@ -1,6 +1,6 @@
 {
  "start_cash": 10000.0,
- "cash": 9318.058,
+ "cash": 9440.146,
  "open": [
   {
    "pid": "5e4d97e7",
@@ -23,34 +23,9 @@
    "cat": "Econ/Finance",
    "fair_at_entry": 0.9553,
    "tier": "explore",
-   "last_value": 99.6016,
-   "last_mark_ts": "2026-11-20T22:36:31Z",
-   "last_bid": 0.92
-  },
-  {
-   "pid": "15b2b13a",
-   "c": "0x910aabbfae28b3569929c31fb5461f4db13f7ddd427bdee1e696d313125838e3",
-   "mid": "3580933",
-   "q": "Will Puma Shen win the next Taipei Mayor election?",
-   "e": "Taipei Mayor Election Winner",
-   "s": "taipei-mayor-election-winner-20260813125857100",
-   "side": "sell",
-   "token": "72820619922053432516748905329266890906103969024802768151634670763988243600546",
-   "outcome": "No",
-   "qty": 122.088,
-   "px": 0.187,
-   "tpx": 0.813,
-   "fee": 0.7424,
-   "cost": 100.0,
-   "opened": "2026-09-27T10:09:46Z",
-   "end": "2026-11-29T04:59:00Z",
-   "best_at_open": 0.813,
-   "cat": "Elections",
-   "fair_at_entry": 0.8525,
-   "tier": "explore",
-   "last_value": 77.0375,
-   "last_mark_ts": "2026-11-20T22:36:31Z",
-   "last_bid": 0.631
+   "last_value": 106.2056,
+   "last_mark_ts": "2026-12-05T17:53:40Z",
+   "last_bid": 0.981
   },
   {
    "pid": "b6e67e22",
@@ -73,9 +48,9 @@
    "cat": "Econ/Finance",
    "fair_at_entry": 0.8395,
    "tier": "explore",
-   "last_bid": 0.972,
-   "last_value": 121.5,
-   "last_mark_ts": "2026-11-20T22:36:31Z"
+   "last_bid": 0.978,
+   "last_value": 122.25,
+   "last_mark_ts": "2026-12-05T17:53:40Z"
   }
  ],
  "closed": [
@@ -665,6 +640,34 @@
    "closed": "2026-11-15T00:12:41Z",
    "reason": "погашение: выигрыш",
    "pnl": 5.7082
+  },
+  {
+   "pid": "15b2b13a",
+   "c": "0x910aabbfae28b3569929c31fb5461f4db13f7ddd427bdee1e696d313125838e3",
+   "mid": "3580933",
+   "q": "Will Puma Shen win the next Taipei Mayor election?",
+   "e": "Taipei Mayor Election Winner",
+   "s": "taipei-mayor-election-winner-20260813125857100",
+   "side": "sell",
+   "token": "72820619922053432516748905329266890906103969024802768151634670763988243600546",
+   "outcome": "No",
+   "qty": 122.088,
+   "px": 0.187,
+   "tpx": 0.813,
+   "fee": 0.7424,
+   "cost": 100.0,
+   "opened": "2026-09-27T10:09:46Z",
+   "end": "2026-11-29T04:59:00Z",
+   "best_at_open": 0.813,
+   "cat": "Elections",
+   "fair_at_entry": 0.8525,
+   "tier": "explore",
+   "last_bid": 0.631,
+   "exit_px": 0.0,
+   "proceeds": 122.088,
+   "closed": "2026-12-05T17:53:40Z",
+   "reason": "погашение: выигрыш",
+   "pnl": 22.088
   }
  ],
  "trades": [
@@ -1198,6 +1201,18 @@
    "exit_px": 0.0,
    "proceeds": 105.7082,
    "pnl": 5.7082,
+   "reason": "погашение: выигрыш"
+  },
+  {
+   "ts": "2026-12-05T17:53:40Z",
+   "action": "close",
+   "pid": "15b2b13a",
+   "q": "Will Puma Shen win the next Taipei Mayor election?",
+   "side": "sell",
+   "qty": 122.088,
+   "exit_px": 0.0,
+   "proceeds": 122.088,
+   "pnl": 22.088,
    "reason": "погашение: выигрыш"
   }
  ]
