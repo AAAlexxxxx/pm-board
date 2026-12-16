@@ -1,30 +1,7 @@
 {
  "start_cash": 10000.0,
- "cash": 7845.0655,
- "open": [
-  {
-   "pid": "f9adf0b8",
-   "c": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
-   "mid": "682705",
-   "q": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
-   "e": "Prime Minister of Israel after the next election?",
-   "s": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
-   "side": "sell",
-   "token": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
-   "outcome": "No",
-   "qty": 1408.4507,
-   "px": 0.29,
-   "tpx": 0.71,
-   "fee": 0.0,
-   "cost": 1000.0,
-   "opened": "2026-09-25T14:21:33Z",
-   "end": "2026-10-27T23:59:00Z",
-   "best_at_open": 0.71,
-   "last_value": 1270.4225,
-   "last_mark_ts": "2026-12-05T18:44:35Z",
-   "last_bid": 0.902
-  }
- ],
+ "cash": 9253.5162,
+ "open": [],
  "closed": [
   {
    "pid": "e582a55d",
@@ -277,6 +254,31 @@
    "closed": "2026-11-20T22:36:30Z",
    "reason": "погашение: выигрыш",
    "pnl": 195.9692
+  },
+  {
+   "pid": "f9adf0b8",
+   "c": "0x7586a96520578acaaaa4ea84a2582f197f84255da1f3392a7aa300386c187b37",
+   "mid": "682705",
+   "q": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+   "e": "Prime Minister of Israel after the next election?",
+   "s": "who-will-be-the-next-prime-minister-of-israel-after-the-next-election",
+   "side": "sell",
+   "token": "54533569528927082430133047556849600511985191158927477533124630301934489498530",
+   "outcome": "No",
+   "qty": 1408.4507,
+   "px": 0.29,
+   "tpx": 0.71,
+   "fee": 0.0,
+   "cost": 1000.0,
+   "opened": "2026-09-25T14:21:33Z",
+   "end": "2026-10-27T23:59:00Z",
+   "best_at_open": 0.71,
+   "last_bid": 0.902,
+   "exit_px": 0.0,
+   "proceeds": 1408.4507,
+   "closed": "2026-12-16T04:43:19Z",
+   "reason": "погашение: выигрыш",
+   "pnl": 408.4507
   }
  ],
  "trades": [
@@ -518,6 +520,18 @@
    "exit_px": 0.0,
    "proceeds": 1195.9692,
    "pnl": 195.9692,
+   "reason": "погашение: выигрыш"
+  },
+  {
+   "ts": "2026-12-16T04:43:19Z",
+   "action": "close",
+   "pid": "f9adf0b8",
+   "q": "Will Benjamin Netanyahu be the next Prime Minister of Israel?",
+   "side": "sell",
+   "qty": 1408.4507,
+   "exit_px": 0.0,
+   "proceeds": 1408.4507,
+   "pnl": 408.4507,
    "reason": "погашение: выигрыш"
   }
  ]
