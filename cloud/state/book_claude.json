@@ -23,9 +23,9 @@
    "cat": "Econ/Finance",
    "fair_at_entry": 0.8395,
    "tier": "explore",
-   "last_bid": 0.986,
-   "last_value": 123.25,
-   "last_mark_ts": "2026-12-21T08:43:39Z"
+   "last_bid": 0.987,
+   "last_value": 123.375,
+   "last_mark_ts": "2026-12-21T18:50:26Z"
   },
   {
    "pid": "9aa9ebfa",
@@ -48,9 +48,9 @@
    "cat": "US Politics",
    "fair_at_entry": 0.9897,
    "tier": "explore",
-   "last_bid": 0.975,
-   "last_value": 100.7837,
-   "last_mark_ts": "2026-12-21T08:43:39Z"
+   "last_bid": 0.979,
+   "last_value": 101.1972,
+   "last_mark_ts": "2026-12-21T18:50:26Z"
   },
   {
    "pid": "c071ffa1",
@@ -73,9 +73,9 @@
    "cat": "Econ/Finance",
    "fair_at_entry": 0.9679,
    "tier": "explore",
-   "last_bid": 0.961,
-   "last_value": 101.5166,
-   "last_mark_ts": "2026-12-21T08:43:39Z"
+   "last_bid": 0.968,
+   "last_value": 102.256,
+   "last_mark_ts": "2026-12-21T18:50:26Z"
   },
   {
    "pid": "a749c56f",
@@ -98,9 +98,9 @@
    "cat": "US Politics",
    "fair_at_entry": 0.8896,
    "tier": "explore",
-   "last_bid": 0.957,
-   "last_value": 109.8572,
-   "last_mark_ts": "2026-12-21T08:43:39Z"
+   "last_bid": 0.967,
+   "last_value": 111.0051,
+   "last_mark_ts": "2026-12-21T18:50:26Z"
   }
  ],
  "closed": [
