@@ -23,9 +23,9 @@
    "cat": "Econ/Finance",
    "fair_at_entry": 0.8395,
    "tier": "explore",
-   "last_bid": 0.989,
-   "last_value": 123.625,
-   "last_mark_ts": "2026-12-23T21:28:58Z"
+   "last_bid": 0.984,
+   "last_value": 123.0,
+   "last_mark_ts": "2026-12-24T01:46:22Z"
   },
   {
    "pid": "9aa9ebfa",
@@ -50,7 +50,7 @@
    "tier": "explore",
    "last_bid": 0.985,
    "last_value": 101.8174,
-   "last_mark_ts": "2026-12-23T21:28:58Z"
+   "last_mark_ts": "2026-12-24T01:46:22Z"
   },
   {
    "pid": "c071ffa1",
@@ -75,7 +75,7 @@
    "tier": "explore",
    "last_bid": 0.981,
    "last_value": 103.6293,
-   "last_mark_ts": "2026-12-23T21:28:58Z"
+   "last_mark_ts": "2026-12-24T01:46:22Z"
   },
   {
    "pid": "a749c56f",
@@ -100,7 +100,7 @@
    "tier": "explore",
    "last_bid": 0.986,
    "last_value": 113.1862,
-   "last_mark_ts": "2026-12-23T21:28:58Z"
+   "last_mark_ts": "2026-12-24T01:46:23Z"
   }
  ],
  "closed": [
