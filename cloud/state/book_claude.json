@@ -25,7 +25,7 @@
    "tier": "explore",
    "last_bid": 0.999,
    "last_value": 124.875,
-   "last_mark_ts": "2026-12-31T15:39:36Z"
+   "last_mark_ts": "2026-12-31T17:55:47Z"
   },
   {
    "pid": "9aa9ebfa",
@@ -50,7 +50,7 @@
    "tier": "explore",
    "last_bid": 0.997,
    "last_value": 103.0578,
-   "last_mark_ts": "2026-12-31T15:39:36Z"
+   "last_mark_ts": "2026-12-31T17:55:47Z"
   },
   {
    "pid": "c071ffa1",
@@ -75,7 +75,7 @@
    "tier": "explore",
    "last_bid": 0.995,
    "last_value": 105.1082,
-   "last_mark_ts": "2026-12-31T15:39:36Z"
+   "last_mark_ts": "2026-12-31T17:55:47Z"
   },
   {
    "pid": "a749c56f",
@@ -100,7 +100,7 @@
    "tier": "explore",
    "last_bid": 0.998,
    "last_value": 114.5637,
-   "last_mark_ts": "2026-12-31T15:39:36Z"
+   "last_mark_ts": "2026-12-31T17:55:48Z"
   }
  ],
  "closed": [
